@@ -12,7 +12,7 @@ export default function Home() {
         <div className="header-inner">
           <div className="brand-nav">
             <a className="brand" href="/">
-              ChauffeurCo
+              Elite Chauffering
             </a>
 
             <nav className="nav">
