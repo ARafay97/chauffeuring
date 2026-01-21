@@ -6,7 +6,7 @@ export default function Home() {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="home">
+    <div className="home fade-in">
       {/* HEADER */}
       <header className="site-header">
         <div className="header-inner">
